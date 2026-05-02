@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "RT 004",
+    "person": "Haryo",
+    "phone": "6285215835164",
+    "type": "RT",
+    "icon": "🏘️",
+    "status": "Ketua RT"
+  },
+  {
+    "id": 2,
+    "name": "RT 007",
+    "person": "Ganjar",
+    "phone": "6282125693200",
+    "type": "RT",
+    "icon": "🏘️",
+    "status": "Ketua RT"
+  },
+  {
+    "id": 3,
+    "name": "Akbar",
+    "person": "",
+    "phone": "628984568502",
+    "type": "Security",
+    "icon": "👮",
+    "status": "Security"
+  },
+  {
+    "id": 4,
+    "name": "Reza",
+    "person": "",
+    "phone": "6285811524927",
+    "type": "Security",
+    "icon": "👮",
+    "status": "Security"
+  },
+  {
+    "id": 5,
+    "name": "Pak Dayat",
+    "person": "",
+    "phone": "6281315124150",
+    "type": "Security",
+    "icon": "👮",
+    "status": "Danru Security"
+  }
+]

@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "username": "admin",
+        "password": "$2y$10$NXFUABCD/y/346truqtx2.dW19WFKSTKGAET2PmAxNlcAvfilVU/6",
+        "nama": "Administrator",
+        "role": "admin",
+        "rt": null,
+        "created_at": "2026-03-05 20:00:00"
+    },
+    {
+        "id": 2,
+        "username": "rt004",
+        "password": "$2y$10$hG/oAwDGj03wDDZNuDGGyuxUlUWiRrOSrJqF7WvjQ2uQX8yfjtBta",
+        "nama": "Ketua RT 004",
+        "role": "rt",
+        "rt": "004",
+        "created_at": "2026-03-05 20:00:00"
+    },
+    {
+        "id": 3,
+        "username": "rt007",
+        "password": "$2y$10$ViZzaQdd9d57aGGJQEmb3u9NwkaihjI.jCoIJQpPgZcKaiwtkCu6q",
+        "nama": "Ketua RT 007",
+        "role": "rt",
+        "rt": "007",
+        "created_at": "2026-03-05 20:00:00"
+    }
+]

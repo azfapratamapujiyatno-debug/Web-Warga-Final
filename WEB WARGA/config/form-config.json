@@ -1,0 +1,10 @@
+[
+    {
+        "id": "field_1772945704_1573",
+        "label": "apa",
+        "icon": "📝",
+        "type": "email",
+        "placeholder": "",
+        "required": true
+    }
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "id": 1,
+        "nomor_blok": "FC 35",
+        "nama": "NOVAN",
+        "no_telepon": "08654657576",
+        "alamat": "-",
+        "pekerjaan": "hacker",
+        "jenis_kelamin": "Laki-laki",
+        "status_rumah": "",
+        "pilihan_agama": "Islam",
+        "anak_laki_laki": 0,
+        "anak_perempuan": 0,
+        "ada_istri": 1,
+        "tanggal_dibuat": "2026-04-18 17:21:46"
+    }
+]
